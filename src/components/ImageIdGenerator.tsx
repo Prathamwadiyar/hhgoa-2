@@ -450,46 +450,46 @@ export default function ImageIdGenerator() {
         </div>
 
         {/* Integrated Template Selection Grid inside Generator */}
-        <div className="mb-12 max-w-5xl mx-auto">
-          <div className="flex items-center justify-between mb-4">
+        <div className="mb-8 sm:mb-12 max-w-5xl mx-auto">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-3 sm:mb-4 gap-1">
             <label className="text-xs uppercase tracking-widest font-bold text-hh-black">
               01 / CHOOSE TEMPLATE VIBE
             </label>
-            <span className="text-xs font-mono text-neutral-500">
+            <span className="text-[11px] sm:text-xs font-mono text-neutral-500">
               {selectedTemplate.name} — {selectedTemplate.vibe}
             </span>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4">
             {TEMPLATES.map((tpl) => (
               <div
                 key={tpl.id}
                 onClick={() => setSelectedTemplate(tpl)}
-                className={`group cursor-pointer border-2 overflow-hidden bg-white p-3 transition-all duration-200 ${
+                className={`group cursor-pointer border-2 overflow-hidden bg-white p-2 sm:p-3 transition-all duration-200 ${
                   selectedTemplate.id === tpl.id
-                    ? 'border-hh-pink shadow-[6px_6px_0px_0px_rgba(255,0,128,1)] bg-hh-pink/5 scale-[1.02]'
+                    ? 'border-hh-pink shadow-[4px_4px_0px_0px_rgba(255,0,128,1)] sm:shadow-[6px_6px_0px_0px_rgba(255,0,128,1)] bg-hh-pink/5 scale-[1.01]'
                     : 'border-black hover:border-hh-green hover:shadow-[4px_4px_0px_0px_rgba(11,104,57,1)]'
                 }`}
               >
-                <div className="aspect-[4/5] bg-neutral-100 overflow-hidden relative mb-2">
+                <div className="aspect-[4/5] bg-neutral-100 overflow-hidden relative mb-1.5 sm:mb-2">
                   <img
                     src={tpl.src}
                     alt={tpl.name}
                     className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                   />
-                  <span className="absolute top-2 left-2 text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 bg-black text-white">
+                  <span className="absolute top-1.5 left-1.5 text-[8px] sm:text-[10px] uppercase font-bold tracking-wider px-1.5 py-0.5 bg-black text-white">
                     {tpl.badge}
                   </span>
                 </div>
                 <div className="flex justify-between items-center">
-                  <div>
-                    <h4 className="text-xs font-bold text-black tracking-tight">{tpl.name}</h4>
-                    <p className="text-[10px] font-mono text-neutral-500 truncate max-w-[110px]">{tpl.vibe}</p>
+                  <div className="overflow-hidden pr-1">
+                    <h4 className="text-[11px] sm:text-xs font-bold text-black tracking-tight truncate">{tpl.name}</h4>
+                    <p className="text-[9px] sm:text-[10px] font-mono text-neutral-500 truncate">{tpl.vibe}</p>
                   </div>
-                  <div className={`w-4 h-4 rounded-full border border-black flex items-center justify-center ${
+                  <div className={`w-3.5 h-3.5 sm:w-4 sm:h-4 rounded-full border border-black flex items-center justify-center flex-shrink-0 ${
                     selectedTemplate.id === tpl.id ? 'bg-hh-pink' : 'bg-transparent'
                   }`}>
-                    {selectedTemplate.id === tpl.id && <div className="w-1.5 h-1.5 bg-white rounded-full" />}
+                    {selectedTemplate.id === tpl.id && <div className="w-1 sm:w-1.5 h-1 sm:h-1.5 bg-white rounded-full" />}
                   </div>
                 </div>
               </div>
@@ -498,12 +498,12 @@ export default function ImageIdGenerator() {
         </div>
 
         {/* Generator Controls & Live Interactive Preview */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start max-w-5xl mx-auto">
           {/* Controls */}
-          <div className="lg:col-span-6 space-y-8 bg-white border border-black p-6 md:p-8 shadow-[8px_8px_0px_0px_rgba(0,0,0,1)]">
-            <h3 className="text-xl font-bold uppercase tracking-tight text-hh-black border-b border-black/10 pb-3 flex justify-between items-center">
+          <div className="lg:col-span-6 space-y-6 sm:space-y-8 bg-white border border-black p-4 sm:p-6 md:p-8 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] sm:shadow-[8px_8px_0px_0px_rgba(0,0,0,1)]">
+            <h3 className="text-lg sm:text-xl font-bold uppercase tracking-tight text-hh-black border-b border-black/10 pb-3 flex justify-between items-center">
               <span>02 / ID CREDENTIALS & PHOTO</span>
-              <span className="text-xs font-mono font-normal text-neutral-400">STEP 2 OF 2</span>
+              <span className="text-[10px] sm:text-xs font-mono font-normal text-neutral-400">STEP 2 OF 2</span>
             </h3>
 
             {/* Photo Upload & Transformation Controls */}
@@ -523,7 +523,7 @@ export default function ImageIdGenerator() {
                     handleFileUpload(e.dataTransfer.files[0]);
                   }
                 }}
-                className={`border-2 border-dashed cursor-pointer p-4 min-h-[120px] flex flex-col items-center justify-center text-center transition-colors ${
+                className={`border-2 border-dashed cursor-pointer p-4 min-h-[110px] sm:min-h-[120px] flex flex-col items-center justify-center text-center transition-colors ${
                   dragOver ? 'border-hh-pink bg-hh-pink/5' : 'border-neutral-300 hover:border-hh-green bg-neutral-50'
                 }`}
                 onClick={() => document.getElementById('file-input')?.click()}
@@ -541,34 +541,34 @@ export default function ImageIdGenerator() {
                 />
                 
                 {imageSrc ? (
-                  <div className="flex items-center space-x-4 w-full justify-center">
-                    <div className="w-14 h-14 rounded-full overflow-hidden border-2 border-hh-green flex-shrink-0">
+                  <div className="flex items-center space-x-3 sm:space-x-4 w-full justify-center">
+                    <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full overflow-hidden border-2 border-hh-green flex-shrink-0">
                       <img src={imageSrc} alt="Preview" className="w-full h-full object-cover" />
                     </div>
                     <div className="text-left">
                       <p className="text-xs font-bold text-black">Mugshot Loaded</p>
-                      <p className="text-[11px] font-mono text-neutral-500">Click or drag to swap photo</p>
+                      <p className="text-[10px] sm:text-[11px] font-mono text-neutral-500">Click or drag to swap photo</p>
                     </div>
                   </div>
                 ) : (
                   <div className="space-y-1">
-                    <p className="text-sm font-bold tracking-tight text-neutral-800">DROP YOUR FACE HERE</p>
-                    <p className="text-xs text-neutral-400 font-mono">Supports JPG, PNG, HEIC</p>
+                    <p className="text-xs sm:text-sm font-bold tracking-tight text-neutral-800">DROP YOUR FACE HERE</p>
+                    <p className="text-[10px] sm:text-xs text-neutral-400 font-mono">Supports JPG, PNG, HEIC</p>
                   </div>
                 )}
               </div>
 
               {/* Photo Manipulation Controls (Rotate, Zoom, Shift) */}
               {imageSrc && (
-                <div className="bg-neutral-50 border border-black/10 p-4 space-y-4 rounded-sm">
+                <div className="bg-neutral-50 border border-black/10 p-3 sm:p-4 space-y-3 sm:space-y-4 rounded-sm">
                   <div className="flex items-center justify-between border-b border-black/10 pb-2">
-                    <span className="text-xs font-bold uppercase tracking-wider text-black">ADJUST PHOTO POSITION</span>
+                    <span className="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-black">ADJUST PHOTO POSITION</span>
                     <button
                       type="button"
                       onClick={resetTransforms}
                       className="text-[10px] font-mono text-neutral-500 hover:text-hh-pink underline"
                     >
-                      Reset Adjustments
+                      Reset
                     </button>
                   </div>
 
@@ -605,7 +605,7 @@ export default function ImageIdGenerator() {
                   </div>
 
                   {/* Rotate & Pan Grid */}
-                  <div className="grid grid-cols-2 gap-3 pt-1">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 pt-1">
                     <button
                       type="button"
                       onClick={rotatePhoto}
@@ -614,26 +614,28 @@ export default function ImageIdGenerator() {
                       <span>🔄 Rotate ({rotation}°)</span>
                     </button>
 
-                    <div className="flex items-center justify-center space-x-2 text-xs font-mono">
-                      <span className="text-[10px]">Pan X/Y</span>
-                      <input
-                        type="range"
-                        min="-150"
-                        max="150"
-                        value={offsetX}
-                        onChange={(e) => setOffsetX(parseInt(e.target.value))}
-                        className="w-16 accent-hh-green"
-                        title="Horizontal Pan"
-                      />
-                      <input
-                        type="range"
-                        min="-150"
-                        max="150"
-                        value={offsetY}
-                        onChange={(e) => setOffsetY(parseInt(e.target.value))}
-                        className="w-16 accent-hh-green"
-                        title="Vertical Pan"
-                      />
+                    <div className="flex items-center justify-between sm:justify-center space-x-2 text-xs font-mono bg-white border border-black/20 px-3 py-1.5 sm:py-0">
+                      <span className="text-[10px] whitespace-nowrap">Pan X/Y</span>
+                      <div className="flex items-center space-x-2">
+                        <input
+                          type="range"
+                          min="-150"
+                          max="150"
+                          value={offsetX}
+                          onChange={(e) => setOffsetX(parseInt(e.target.value))}
+                          className="w-14 sm:w-16 accent-hh-green cursor-pointer"
+                          title="Horizontal Pan"
+                        />
+                        <input
+                          type="range"
+                          min="-150"
+                          max="150"
+                          value={offsetY}
+                          onChange={(e) => setOffsetY(parseInt(e.target.value))}
+                          className="w-14 sm:w-16 accent-hh-green cursor-pointer"
+                          title="Vertical Pan"
+                        />
+                      </div>
                     </div>
                   </div>
                 </div>

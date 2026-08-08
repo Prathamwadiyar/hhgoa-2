@@ -21,6 +21,13 @@ export const metadata: Metadata = {
   description: "Create your official HH Goa 2026 Image ID card. Choose your vibe, drop your photo, and lock in for Hacker House Goa.",
 };
 
+export const viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 1,
+  themeColor: "#fffbe8",
+};
+
 interface RootLayoutProps {
   children: React.ReactNode;
 }

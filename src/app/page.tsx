@@ -50,9 +50,9 @@ export default function Home() {
 
       {/* Navigation Header */}
       <header className="border-b border-black w-full sticky top-0 bg-[#fffbe8]/95 backdrop-blur-md z-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-          <div className="flex items-center space-x-6">
-            <Link href="/" className="font-bold tracking-[0.2em] text-sm hover:text-hh-pink transition-colors">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+          <div className="flex items-center space-x-3 sm:space-x-6">
+            <Link href="/" className="font-bold tracking-[0.15em] sm:tracking-[0.2em] text-xs sm:text-sm hover:text-hh-pink transition-colors whitespace-nowrap">
               HH GOA 2026
             </Link>
             <span className="font-mono text-xs text-neutral-400 hidden sm:inline-block">
@@ -75,10 +75,10 @@ export default function Home() {
             </button>
           </nav>
 
-          <div className="flex items-center space-x-4">
+          <div className="flex items-center space-x-2 sm:space-x-4">
             <button
               onClick={handleCreateClick}
-              className="bg-hh-green hover:bg-black text-white text-xs font-bold uppercase tracking-widest px-5 py-2.5 border border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-x-0.5 hover:translate-y-0.5 transition-all duration-150"
+              className="bg-hh-green hover:bg-black text-white text-[10px] sm:text-xs font-bold uppercase tracking-wider sm:tracking-widest px-3 py-2 sm:px-5 sm:py-2.5 border border-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] sm:shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-x-0.5 hover:translate-y-0.5 transition-all duration-150 whitespace-nowrap"
             >
               CREATE YOUR ID
             </button>
@@ -87,7 +87,7 @@ export default function Home() {
       </header>
 
       {/* Ticker Tape Banner */}
-      <div className="bg-black text-hh-yellow border-b border-black overflow-hidden whitespace-nowrap py-2 text-xs font-mono font-bold tracking-widest uppercase select-none">
+      <div className="bg-black text-hh-yellow border-b border-black overflow-hidden whitespace-nowrap py-2 text-[10px] sm:text-xs font-mono font-bold tracking-widest uppercase select-none">
         <div className="inline-block animate-marquee">
           HH GOA 2026 · OCT 28-31 · 500 ELITE BUILDERS · HIGH-SPEED FIBER · OCEAN AT YOUR DOORSTEP · #FRAMEINGOA · LESS NOISE MORE SIGNAL ·&nbsp;
         </div>
@@ -99,39 +99,39 @@ export default function Home() {
       {/* Main Content */}
       <main className="flex-grow">
         {/* Hero Section */}
-        <section className="hero-section min-h-[85vh] flex flex-col justify-center border-b border-black px-4 sm:px-6 lg:px-8 relative overflow-hidden py-16">
+        <section className="hero-section min-h-[85vh] flex flex-col justify-center border-b border-black px-4 sm:px-6 lg:px-8 relative overflow-hidden py-10 sm:py-16">
           {/* Grid pattern background */}
           <div className="absolute inset-0 bg-[linear-gradient(to_right,#00000008_1px,transparent_1px),linear-gradient(to_bottom,#00000008_1px,transparent_1px)] bg-[size:4rem_4rem] pointer-events-none" />
 
-          <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+          <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
             {/* Left Typographic Column */}
-            <div className="lg:col-span-7 space-y-8 text-left">
-              <div className="space-y-4">
-                <span className="inline-block text-xs uppercase tracking-[0.3em] font-semibold text-hh-pink bg-hh-pink/10 border border-hh-pink/20 px-3 py-1 rounded-full">
+            <div className="lg:col-span-7 space-y-6 sm:space-y-8 text-left">
+              <div className="space-y-3 sm:space-y-4">
+                <span className="inline-block text-[10px] sm:text-xs uppercase tracking-[0.2em] sm:tracking-[0.3em] font-semibold text-hh-pink bg-hh-pink/10 border border-hh-pink/20 px-2.5 py-1 rounded-full">
                   OFFICIAL HH GOA 2026 DIGITAL ACTIVATION
                 </span>
                 
-                <h1 className="text-7xl sm:text-[9rem] md:text-[11rem] font-bold tracking-tight text-hh-green font-display leading-[0.8] uppercase">
+                <h1 className="text-4xl xs:text-5xl sm:text-7xl md:text-[9rem] lg:text-[11rem] font-bold tracking-tight text-hh-green font-display leading-[0.85] sm:leading-[0.8] uppercase break-words">
                   <span className="block">HACKER HOUSE</span>
                   <span className="block text-stroke-pink">IMAGE ID</span>
                 </h1>
               </div>
 
-              <p className="text-lg sm:text-xl text-neutral-800 font-mono max-w-xl leading-relaxed">
+              <p className="text-base sm:text-xl text-neutral-800 font-mono max-w-xl leading-relaxed">
                 Turn your mugshot into your official Hacker House Goa 2026 identity. 4 custom poster templates, HHG26-#### Builder IDs, meme quote badges, and instant 1-click sharing on X.
               </p>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
                 <button
                   onClick={handleCreateClick}
-                  className="bg-hh-yellow text-black hover:bg-black hover:text-white px-8 py-5 border-2 border-black font-bold uppercase tracking-wider text-sm text-center shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:translate-x-1 hover:translate-y-1 transition-all duration-200"
+                  className="bg-hh-yellow text-black hover:bg-black hover:text-white px-6 sm:px-8 py-4 sm:py-5 border-2 border-black font-bold uppercase tracking-wider text-xs sm:text-sm text-center shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] sm:shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:translate-x-1 hover:translate-y-1 transition-all duration-200"
                 >
                   CREATE YOUR IMAGE ID NOW →
                 </button>
 
                 <button
                   onClick={() => scrollToSection('vibes-section')}
-                  className="px-6 py-4 font-mono text-xs uppercase tracking-wider hover:underline flex items-center justify-center space-x-2 text-neutral-700"
+                  className="px-4 py-3 font-mono text-xs uppercase tracking-wider hover:underline flex items-center justify-center space-x-2 text-neutral-700"
                 >
                   <span>SEE POSTER VIBES</span>
                   <span className="animate-bounce">↓</span>
@@ -140,47 +140,47 @@ export default function Home() {
             </div>
 
             {/* Right Deck of Cards Showcase (Matching attached design mockup) */}
-            <div className="lg:col-span-5 relative flex justify-center py-6">
-              <div className="relative w-full max-w-lg h-[460px] flex items-center justify-center">
+            <div className="lg:col-span-5 relative flex justify-center py-4 sm:py-6 overflow-hidden">
+              <div className="relative w-full max-w-lg h-[380px] xs:h-[420px] sm:h-[460px] flex items-center justify-center scale-[0.82] xs:scale-[0.92] sm:scale-100 origin-center">
                 {/* Card 1: Goa Builder (Far left behind) */}
-                <div className="absolute left-0 sm:left-2 top-0 w-48 sm:w-56 bg-white border-2 border-black p-2.5 shadow-[6px_6px_0px_0px_rgba(11,104,57,1)] z-10 transition-transform duration-300 hover:z-50 hover:-translate-y-2">
+                <div className="absolute left-0 sm:left-2 top-0 w-44 xs:w-48 sm:w-56 bg-white border-2 border-black p-2 sm:p-2.5 shadow-[4px_4px_0px_0px_rgba(11,104,57,1)] sm:shadow-[6px_6px_0px_0px_rgba(11,104,57,1)] z-10 transition-transform duration-300 hover:z-50 hover:-translate-y-2">
                   <div className="aspect-[4/5] overflow-hidden bg-neutral-100 border border-black">
                     <img src="/hhgoa-poster-1.png" alt="Goa Builder" className="w-full h-full object-cover" />
                   </div>
                   <div className="mt-2 text-left">
-                    <p className="text-[11px] font-bold text-black tracking-tight">GOA BUILDER</p>
+                    <p className="text-[10px] sm:text-[11px] font-bold text-black tracking-tight">GOA BUILDER</p>
                   </div>
                 </div>
 
                 {/* Card 2: Game On (Overlaps Card 1) */}
-                <div className="absolute left-14 sm:left-20 top-4 sm:top-6 w-48 sm:w-56 bg-white border-2 border-black p-2.5 shadow-[6px_6px_0px_0px_rgba(255,0,128,1)] z-20 transition-transform duration-300 hover:z-50 hover:-translate-y-2">
+                <div className="absolute left-10 xs:left-14 sm:left-20 top-3 sm:top-6 w-44 xs:w-48 sm:w-56 bg-white border-2 border-black p-2 sm:p-2.5 shadow-[4px_4px_0px_0px_rgba(255,0,128,1)] sm:shadow-[6px_6px_0px_0px_rgba(255,0,128,1)] z-20 transition-transform duration-300 hover:z-50 hover:-translate-y-2">
                   <div className="aspect-[4/5] overflow-hidden bg-neutral-100 border border-black">
                     <img src="/hhgoa-poster-2.png" alt="Game On" className="w-full h-full object-cover" />
                   </div>
                   <div className="mt-2 text-left">
-                    <p className="text-[11px] font-bold text-black tracking-tight">GAME ON</p>
+                    <p className="text-[10px] sm:text-[11px] font-bold text-black tracking-tight">GAME ON</p>
                   </div>
                 </div>
 
                 {/* Card 3: Pixel Arcade (Overlaps Card 2) */}
-                <div className="absolute left-28 sm:left-38 top-8 sm:top-12 w-48 sm:w-56 bg-white border-2 border-black p-2.5 shadow-[6px_6px_0px_0px_rgba(254,225,1,1)] z-30 transition-transform duration-300 hover:z-50 hover:-translate-y-2">
+                <div className="absolute left-20 xs:left-28 sm:left-38 top-6 sm:top-12 w-44 xs:w-48 sm:w-56 bg-white border-2 border-black p-2 sm:p-2.5 shadow-[4px_4px_0px_0px_rgba(254,225,1,1)] sm:shadow-[6px_6px_0px_0px_rgba(254,225,1,1)] z-30 transition-transform duration-300 hover:z-50 hover:-translate-y-2">
                   <div className="aspect-[4/5] overflow-hidden bg-neutral-100 border border-black">
                     <img src="/hhgoa-poster-3.png" alt="Pixel Arcade" className="w-full h-full object-cover" />
                   </div>
                   <div className="flex justify-between items-center mt-2">
-                    <p className="text-[11px] font-bold text-black tracking-tight">PIXEL ARCADE</p>
-                    <span className="text-[8px] bg-hh-yellow text-black font-bold px-1.5 py-0.5 border border-black">8-BIT</span>
+                    <p className="text-[10px] sm:text-[11px] font-bold text-black tracking-tight">PIXEL ARCADE</p>
+                    <span className="text-[7px] sm:text-[8px] bg-hh-yellow text-black font-bold px-1 sm:px-1.5 py-0.5 border border-black">8-BIT</span>
                   </div>
                 </div>
 
                 {/* Card 4: Sunset Retro (Front-most card on the right with pink NEW badge) */}
-                <div className="absolute left-42 sm:left-56 top-12 sm:top-18 w-48 sm:w-56 bg-white border-2 border-black p-2.5 shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] z-40 transition-transform duration-300 hover:z-50 hover:-translate-y-2">
+                <div className="absolute left-30 xs:left-42 sm:left-56 top-9 sm:top-18 w-44 xs:w-48 sm:w-56 bg-white border-2 border-black p-2 sm:p-2.5 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] sm:shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] z-40 transition-transform duration-300 hover:z-50 hover:-translate-y-2">
                   <div className="aspect-[4/5] overflow-hidden bg-neutral-100 border border-black">
                     <img src="/hhgoa-poster-4.png" alt="Sunset Retro" className="w-full h-full object-cover" />
                   </div>
                   <div className="flex justify-between items-center mt-2">
-                    <p className="text-[11px] font-bold text-black tracking-tight">SUNSET RETRO</p>
-                    <span className="text-[8px] bg-hh-pink text-white font-bold px-1.5 py-0.5 border border-black">NEW</span>
+                    <p className="text-[10px] sm:text-[11px] font-bold text-black tracking-tight">SUNSET RETRO</p>
+                    <span className="text-[7px] sm:text-[8px] bg-hh-pink text-white font-bold px-1 sm:px-1.5 py-0.5 border border-black">NEW</span>
                   </div>
                 </div>
               </div>
