@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fffbe8; /* HH Goa signature off-white */
+  --foreground: #000000;
+  
+  --hh-green: #0b6839;
+  --hh-yellow: #fee101;
+  --hh-pink: #ff0080;
+  --hh-offwhite: #fffbe8;
+  --hh-black: #000000;
+}
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --color-hh-green: var(--hh-green);
+  --color-hh-yellow: var(--hh-yellow);
+  --color-hh-pink: var(--hh-pink);
+  --color-hh-offwhite: var(--hh-offwhite);
+  --color-hh-black: var(--hh-black);
+  
+  --font-display: var(--font-imbue), "Times New Roman", serif;
+  --font-mono: var(--font-victor-mono), Arial, monospace;
+}
+
+body {
+  background-color: var(--hh-offwhite);
+  color: var(--hh-black);
+  font-family: var(--font-mono);
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar matching HH Goa */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--hh-offwhite);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--hh-green);
+}
+
+/* Custom selection */
+::selection {
+  background-color: var(--hh-pink);
+  color: var(--hh-yellow);
+}
+
+/* Base heading styles matching HH Goa typography */
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
+
+.text-stroke-pink {
+  -webkit-text-stroke: 1.5px var(--hh-pink);
+  text-stroke: 1.5px var(--hh-pink);
+  color: transparent;
+}
+
+.text-stroke-yellow {
+  -webkit-text-stroke: 1.5px var(--hh-yellow);
+  text-stroke: 1.5px var(--hh-yellow);
+  color: transparent;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: inline-block;
+  animation: marquee 20s linear infinite;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.25s ease-out forwards;
+}
